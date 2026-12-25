@@ -30,6 +30,18 @@ your server produced from them.
 ✅ Angular is what it is written for, but nothing in it is Angular: [React](#react-including-a-streamed-render) including streamed renders, [Fastify](#fastify), [bare node](#a-bare-nodehttp-server), all tested<br>
 ✅ No dependencies<br>
 
+## When to use it
+
+Use it when Angular SSR renders again and again the same public pages: a blog, a catalog, a landing page.
+
+Do not use it when:
+
+- every page is different for each user: there is nothing to share, see [who is allowed to see a cached page](#who-is-allowed-to-see-a-cached-page)
+- a CDN in front of your server already keeps the HTML
+- the pages never change between two deploys: prerender them at build time
+
+The pages are kept in the memory of the process, so with more processes each one has its own cache.
+
 ## Get Started
 
 _Step 1_: install `ng-ssr-caching`
