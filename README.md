@@ -1,4 +1,9 @@
-# NgSsrCaching [![NPM version](https://img.shields.io/npm/v/ng-ssr-caching.svg)](https://www.npmjs.com/package/ng-ssr-caching)
+# NgSsrCaching
+
+[![npm version](https://img.shields.io/npm/v/ng-ssr-caching)](https://www.npmjs.com/package/ng-ssr-caching)
+[![Tests](https://github.com/nigrosimone/ng-ssr-caching/actions/workflows/node.js.yml/badge.svg?branch=main)](https://github.com/nigrosimone/ng-ssr-caching/actions/workflows/node.js.yml)
+[![Node.js](https://img.shields.io/node/v/ng-ssr-caching?label=Node.js)](https://nodejs.org)
+[![License](https://img.shields.io/npm/l/ng-ssr-caching)](./LICENSE)
 
 Cache for server-side rendered pages in Angular SSR.
 
